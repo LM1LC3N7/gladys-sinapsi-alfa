@@ -138,3 +138,5 @@ status then says the connection could not be made.
 
 Everything stays on your network. The integration only connects to the
 address you entered, on the Modbus TCP port.
+
+Sinapsi and its logo are trademarks of Sinapsi S.r.l. This integration is unofficial and is not affiliated with, endorsed or sponsored by Sinapsi S.r.l.

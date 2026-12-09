@@ -150,3 +150,5 @@ lectures : l'état dit alors que la connexion n'a pas pu se faire.
 
 Tout reste sur votre réseau. L'intégration ne se connecte qu'à l'adresse que
 vous avez saisie, sur le port Modbus TCP.
+
+Sinapsi et son logo sont des marques de Sinapsi S.r.l. Cette intégration est non officielle, sans lien avec Sinapsi S.r.l. ni approuvée par Sinapsi S.r.l.

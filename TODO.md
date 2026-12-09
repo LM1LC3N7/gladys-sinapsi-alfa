@@ -126,6 +126,7 @@
   note).
 - **Test kit**: `test/kit/` holds the parts of `~/code/ref/gladys-testkit`
   the tests use (same author, Apache-2.0), so the GitHub CI runs them.
+- Logo (2026-12-09): permitted. The logo is the one shown on the home page of https://www.sinapsi.com (/images/sinapsilogo.png); no brand rules on the site. Owner Sinapsi S.r.l. read in https://www.sinapsi.com/privacy and the footer.
 
 ## Ideas
 

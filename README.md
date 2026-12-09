@@ -33,3 +33,5 @@ npm run format:check
 ```
 
 License: Apache-2.0 (see `LICENSE` and `THIRD_PARTY_NOTICES.md`).
+
+Sinapsi and its logo are trademarks of Sinapsi S.r.l. This integration is unofficial and is not affiliated with, endorsed or sponsored by Sinapsi S.r.l.
